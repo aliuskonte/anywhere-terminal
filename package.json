@@ -194,6 +194,12 @@
           "scope": "application",
           "description": "Block auto-preview for dotfiles (.env, .bashrc), known-sensitive folders (.git, .ssh, .aws, node_modules), and files outside the workspace. The user can press Cmd (macOS) / Ctrl (Win/Linux) during the hover to override. Application-scoped: a hostile workspace cannot disable this trust policy via .vscode/settings.json."
         },
+        "anywhereTerminal.confirmExternalLinks": {
+          "type": "boolean",
+          "default": true,
+          "scope": "application",
+          "description": "Show a confirmation dialog (Open / Copy / Cancel) before opening http(s) URLs clicked in the terminal. When set to false, links are passed directly to VS Code's external URL handler (which still enforces VS Code's trusted-domains protection). Application-scoped: a hostile workspace cannot disable this confirmation via .vscode/settings.json."
+        },
         "anywhereTerminal.fileTree.autoReveal": {
           "type": [
             "boolean",
